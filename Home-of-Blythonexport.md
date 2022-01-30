@@ -131,7 +131,7 @@ frame, 1280, 2, 67
 2, -0.12187, 1.43506, 0.19332 
 etc...     
 </pre>
-5. Figure out what to do with the file, like in this Fedora 34 (Linux) application<br>
+5. Figure out what to do with the file, like in this screenshot:<br> (Fedora 34)<br>
 <a href="https://github.com/vicktar/Blythonexport/blob/main/Capture.PNG">
 <img src="https://github.com/vicktar/Blythonexport/blob/main/Capture.PNG" alt="screenshot" width="400" height="350"></img>
 </a>
