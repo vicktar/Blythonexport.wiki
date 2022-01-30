@@ -1,6 +1,6 @@
 Welcome to the Blythonexport wiki!
 A python script to export A 3DRT blender rigged animations to an ascii file.
-At the time of development, this script was used on the following commerically available model:
+At the time of development, this script was used on the following commerically available model:<br>
 https://3drt.com/store/characters/us-army-marines.html
 
 Sample Fedora 34 (Linux) implementation image:<br>
