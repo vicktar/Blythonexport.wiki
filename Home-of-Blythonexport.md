@@ -21,7 +21,8 @@ This script has no interface in blender, these are the GENERAL steps to use it
   
 4. Run this Python script...in Blender
 
-5. Figure out what to do with the file...sample excerpts of the output file 
+<br>
+sample excerpts of the output file 
 
 <a href="https://github.com/vicktar/Blythonexport/blob/main/uv5sldanim.dat">uv5sldanim</a>.dat
 
@@ -132,6 +133,7 @@ frame, 1280, 2, 67
 2, -0.12187, 1.43506, 0.19332 
 etc...     
 </pre>
+5. Figure out what to do with the file, for example
 Sample Fedora 34 (Linux) implementation image:<br>
 <a href="https://github.com/vicktar/Blythonexport/blob/main/Capture.PNG">
 <img src="https://github.com/vicktar/Blythonexport/blob/main/Capture.PNG" alt="screenshot" width="400" height="350"></img>
