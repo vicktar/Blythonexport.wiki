@@ -22,11 +22,9 @@ This script has no interface in blender, these are the GENERAL steps to use it
 4. Run this Python script...in Blender
 
 <br>
-sample excerpts of the output file 
-
+sample excerpts of the output file:<br>
 <a href="https://github.com/vicktar/Blythonexport/blob/main/uv5sldanim.dat">uv5sldanim</a>.dat
-
-
+<br>
 <pre>
 
 verts, 2517
