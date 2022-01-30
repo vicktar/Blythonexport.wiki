@@ -4,8 +4,9 @@ At the time of development, this script was used on the following commerically a
 https://3drt.com/store/characters/us-army-marines.html
 
 Sample Fedora 34 (Linux) implementation image:<br>
+<a href="https://github.com/vicktar/Blythonexport/blob/main/Capture.PNG">
 <img src="https://github.com/vicktar/Blythonexport/blob/main/Capture.PNG" alt="screenshot" width="400" height="350"></img>
-
+</a>
 This script has no interface in blender, these are the GENERAL steps to use it
 1. Load your model
 
